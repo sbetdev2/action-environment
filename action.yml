@@ -1,6 +1,7 @@
-name: Hello, World!
-description: Greet someone and record the time
-author: GitHub Actions
+# v1.0.0
+name: Action Environment
+description: Build the deployment host matrix from ENVIRONMENTS_YAML
+author: SportBet
 
 inputs:
   production-hosts:

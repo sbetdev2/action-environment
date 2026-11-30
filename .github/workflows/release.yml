@@ -1,0 +1,18 @@
+name: Release
+
+# Tags action.yml releases as action-environment/vX.Y.Z (+ moving vX.Y, vX)
+# from its "# vX.Y.Z" header, via the org-wide shared release job.
+# Consumers reference the major tag:
+#   sbetdev2/action-environment@action-environment/v1
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    uses: sbetdev2/actions/.github/workflows/release-templates.yml@release-templates/v1
